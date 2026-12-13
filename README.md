@@ -1,0 +1,2 @@
+# AdiGam-gemini
+Adigam Ai
